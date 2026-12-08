@@ -1,6 +1,6 @@
 In Lecture I learned about the Header files in C and their types. Also I came to know about manul.cs50.io . IT also includes basic terminals commands. 
 
-========================================== C programming ===============================
+========================================== C programming =================================
 
 In this lecture of C I learned some basic about C programming.
 1. Looping
